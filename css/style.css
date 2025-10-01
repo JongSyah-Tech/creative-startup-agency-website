@@ -1,0 +1,30 @@
+/* Simple keyframes for fade & slide */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-slideUp {
+  animation: slideUp 1.2s ease-out forwards;
+}
+
+#showcase img {
+  width: 100%;          /* penuh sesuai grid */
+  height: 250px;        /* atur tinggi tetap */
+  object-fit: cover;    /* biar gambar ke-crop, ga ketarik */
+  object-position: center; /* fokus tengah */
+  border-radius: 12px;  /* biar tetap rounded */
+}

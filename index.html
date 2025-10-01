@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jong Syah Tech - Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/icon/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="assets/icon/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon/favicon.png">
+</head>
+<body class="bg-gray-900 text-white">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full bg-gray-900 bg-opacity-70 backdrop-blur-md z-50 shadow">
+    <nav class="container mx-auto flex items-center justify-between p-4">
+      <div class="text-2xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-purple-500">
+        JongSyah
+      </div>
+      <ul id="navLinks" class="hidden md:flex space-x-8 font-medium">
+        <li><a href="#home" class="hover:text-pink-400 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-pink-400 transition">About</a></li>
+        <li><a href="#services" class="hover:text-pink-400 transition">Services</a></li>
+        <li><a href="#showcase" class="hover:text-pink-400 transition">Showcase</a></li>
+        <li><a href="#contact" class="hover:text-pink-400 transition">Contact</a></li>
+      </ul>
+      <button id="navToggle" class="md:hidden focus:outline-none">☰</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-purple-900 via-gray-900 to-black relative overflow-hidden">
+    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight animate-fadeIn">
+      Build Your <span class="bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-purple-500">Premium Landing Page</span>
+    </h1>
+    <p class="mt-6 max-w-2xl text-lg text-gray-300 animate-slideUp">Modern, responsive, and crafted to impress. Perfect for startups, agencies, or personal brands.</p>
+    <div class="mt-8 space-x-4">
+      <a href="#services" class="px-6 py-3 rounded-full bg-gradient-to-r from-pink-500 to-purple-600 text-white font-semibold hover:scale-105 transform transition">Get Started</a>
+      <a href="#contact" class="px-6 py-3 rounded-full border border-gray-400 text-white hover:bg-white hover:text-gray-900 transition">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-24 container mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-6">Why Choose Us?</h2>
+    <p class="max-w-2xl mx-auto text-gray-400">We design cinematic landing pages that make your brand stand out. Clean, modern, and built for performance.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-24 bg-gray-800">
+    <div class="container mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-gray-900 rounded-xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-xl font-semibold mb-4">Responsive Design</h3>
+          <p class="text-gray-400">Your site looks perfect on any device.</p>
+        </div>
+        <div class="p-6 bg-gray-900 rounded-xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-xl font-semibold mb-4">Smooth Animations</h3>
+          <p class="text-gray-400">Playful, elegant motion for premium feel.</p>
+        </div>
+        <div class="p-6 bg-gray-900 rounded-xl shadow-lg hover:scale-105 transform transition">
+          <h3 class="text-xl font-semibold mb-4">SEO Friendly</h3>
+          <p class="text-gray-400">Optimized for speed and visibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase" class="py-24 container mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-12">Showcase</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="relative group">  
+        <img src="assets/img/sample1.jpg" class="rounded-xl shadow-lg transform group-hover:scale-105 transition" alt="Project 1">
+      </div>
+      <div class="relative group">
+        <img src="assets/img/sample2.jpg" class="rounded-xl shadow-lg transform group-hover:scale-105 transition" alt="Project 2">
+      </div>
+      <div class="relative group">
+        <img src="assets/img/sample3.jpg" class="rounded-xl shadow-lg transform group-hover:scale-105 transition" alt="Project 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="py-24 bg-gradient-to-r from-pink-500 to-purple-600 text-center">
+    <h2 class="text-4xl font-bold mb-6">Ready to elevate your brand?</h2>
+    <a href="#contact" class="px-8 py-4 rounded-full bg-white text-gray-900 font-semibold hover:scale-110 transform transition">Let’s Talk</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 bg-gray-900 text-center text-gray-500">
+    © <span id="year"></span> Jong Syah Tech. No drama, Just Code.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
