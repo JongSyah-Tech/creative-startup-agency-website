@@ -28,7 +28,7 @@ This is the kind of product & service you can expect if you work with me.
 ---
 
 ## 🖼️ Live Preview  
-👉 [View Demo](https://username.github.io/creative-startup-agency-website/)  
+👉 [View Demo](https://jongsyah-tech.github.io/creative-startup-agency-website/)  
 
 *(link will be active after GitHub Pages deployment)*  
 
